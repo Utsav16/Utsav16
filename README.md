@@ -1,6 +1,6 @@
 # Hi, I'm Utsav
 
-**Data & operations analyst.** I work in operations and analytics in e-commerce logistics, and I build tools that make operations run on numbers, not guesswork: dashboards, data checks, and apps that teams use day to day.
+**Data analyst in Bengaluru with about 2 years of experience in logistics, ride-hailing and finance.** I build the tools behind the numbers: SQL and Python data pipelines, automated reporting and dashboards. I like catching silent data-quality bugs and replacing manual work with tools that people use every day.
 
 ## Featured projects
 
@@ -15,9 +15,15 @@ A framework that checks a dataset before anyone trusts it: column profiling, fiv
 - Python · YAML config · Docker · CI
 
 ## What I work with
-- **Data:** Python, Pandas, SQL, data-quality and drift checks, dashboards
-- **Apps:** JavaScript, HTML/CSS, Supabase, PWAs, GitHub Actions
-- **How I work:** start from the operational question, find the answer in the data, then turn it into a tool people actually use
+- **Data:** SQL, Python (Pandas, NumPy, Matplotlib), Amazon Redshift, Snowflake, MySQL, AWS S3, ETL/ELT pipelines
+- **BI and front end:** Power BI (DAX, Power Query), QuickSight, Excel (VBA), React, TypeScript, JavaScript, HTML/CSS
+- **Tools:** Git, GitHub Actions, Docker, pytest, automated browser testing, Flask, Supabase
 
 ## Interested in
 Operations and supply-chain analytics, data quality, and small products that remove manual work.
+
+## Background
+B.E. in Computer Science and Engineering, CMR Institute of Technology, Bengaluru (2024).
+
+## Contact
+[LinkedIn](https://www.linkedin.com/in/utsavgohat) · [Email](mailto:utsavgohat@gmail.com)
